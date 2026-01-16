@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Unit | Purple & White Form</title>
+    <style>
+        /* CSS FOR COLOR CHANGES ONLY - PURPLE THEME */
+        body {
+            background-color: #f3f2f7; /* Very light purple-grey background */
+            font-family: 'Segoe UI', Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #4e4a59; /* Muted purple-grey for text */
+        }
+
+        .form-card {
+            background: #ffffff; /* Pure White Card */
+            width: 100%;
+            max-width: 750px;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(92, 77, 125, 0.05); /* Subtle purple shadow */
+            border: 1px solid #e1dee5; /* Light purple border */
+        }
+
+        .header h1 {
+            font-size: 24px;
+            color: #5c4d7d; /* Deep Professional Purple */
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            text-align: center;
+            color: #938f99;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 15px;
+            color: #7c6da1; /* Professional Lavender Accent */
+            font-weight: 600;
+            margin: 25px 0 15px 0;
+            border-bottom: 1px solid #eeecf2;
+            padding-bottom: 5px;
+        }
+
+        /* Input Fields */
+        input[type="text"], input[type="tel"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 12px;
+            border: 1px solid #e1dee5;
+            border-radius: 6px;
+            background-color: #faf9fc; /* Very light purple tint in inputs */
+            box-sizing: border-box;
+            font-size: 14px;
+            color: #555;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #9c8fb9; /* Soft purple focus */
+            background-color: #fff;
+        }
+
+        /* Layout Grid */
+        .row { display: flex; gap: 15px; }
+        .flex-1 { flex: 1; }
+        .flex-2 { flex: 2; }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            border: 1px solid #e1dee5;
+        }
+
+        th {
+            background-color: #f6f4f9; /* Lightest purple for header */
+            color: #6d5f8a;
+            font-size: 13px;
+            padding: 12px;
+            border-bottom: 1px solid #e1dee5;
+        }
+
+        td {
+            border: 1px solid #e1dee5;
+            padding: 0;
+        }
+
+        .row-label {
+            padding-left: 15px;
+            font-size: 13px;
+            background: #faf9fc;
+        }
+
+        td input {
+            border: none !important;
+            background: transparent !important;
+            text-align: center;
+        }
+
+        /* Buttons */
+        .footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            margin-top: 40px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-save {
+            background-color: #6750a4; /* Professional Modern Purple */
+            color: white;
+        }
+
+        .btn-save:hover {
+            background-color: #56428a;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: #938f99;
+            border: 1px solid #e1dee5;
+        }
+
+        .btn-outline:hover {
+            background-color: #faf9fc;
+            color: #7c6da1;
+            border-color: #9c8fb9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-card">
+        <div class="header">
+            <h1>Training Unit New Client Information Form</h1>
+            <p>Please complete all required information clearly.</p>
+        </div>
+
+        <div class="section-title">Client Information</div>
+        <input type="text" placeholder="Client Name">
+        <input type="text" placeholder="Address">
+        <div class="row">
+            <div class="flex-2"><input type="text" placeholder="City"></div>
+            <div class="flex-1"><input type="text" placeholder="State"></div>
+            <div class="flex-1"><input type="text" placeholder="Zip Code"></div>
+        </div>
+
+        <div class="section-title">Contact Person</div>
+        <div class="row">
+            <div class="flex-1"><input type="text" placeholder="Full Name"></div>
+            <div class="flex-1"><input type="text" placeholder="Job Title"></div>
+        </div>
+        <div class="row">
+            <div class="flex-1"><input type="tel" placeholder="Phone Number"></div>
+            <div class="flex-1"><input type="text" placeholder="Staff Size"></div>
+        </div>
+
+        <div class="section-title">Medical Equipment</div>
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>X-Ray</th>
+                    <th>CT-Scan</th>
+                    <th>MRI</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="row-label">Quantity</td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+                    <td class="row-label">Model & Year</td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                    <td><input type="text"></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="footer">
+            <button class="btn btn-outline">EXIT</button>
+            <button class="btn btn-outline">HELP</button>
+            <button class="btn btn-save">SAVE</button>
+        </div>
+    </div>
+
+</body>
+</html>
